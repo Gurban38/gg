@@ -1,0 +1,5 @@
+{
+  "name": "AI Shorts Generator",
+  "description": "A SaaS web application that generates short videos based on user prompts using Gemini AI for script, images, and TTS.",
+  "requestFramePermissions": []
+}
